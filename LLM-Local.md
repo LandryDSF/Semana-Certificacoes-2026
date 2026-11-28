@@ -1,5 +1,4 @@
-## Workshop SQL Server Expert - 4ª Edição
-### Construa Soluções com IA Dentro do SQL Server 2025
+## Semana das Certificações Microsoft DP-300 e DP-800
 
 ### ▶️ Instalando e Configurando LLM
 
@@ -14,7 +13,7 @@ Agora precisamos testar se o Ollama está funcionando corretamente. Abra uma jan
 ollama list
 ```
 
-Agora vamos instalar os modelos que serão utilizado no Workshop, alguns para chat e outros para embeddings, você encontra a lista de modelos disponíveis no Ollama no link abaixo:
+Agora vamos instalar os modelos, alguns para chat e outros para embeddings, você encontra a lista de modelos disponíveis no Ollama no link abaixo:
 https://ollama.com/library
 
 **PowerShell:** Instalando Modelo de Chat **mais pesado**, recebe pergunta e gera resposta em linguagem natural.
