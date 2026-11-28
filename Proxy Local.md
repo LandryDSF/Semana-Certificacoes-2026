@@ -1,5 +1,4 @@
-## Workshop SQL Server Expert - 4ª Edição
-### Construa Soluções com IA Dentro do SQL Server 2025
+## Semana das Certificações Microsoft DP-300 e DP-800
 
 ### ▶️ Instalando e Configurando Proxy Local Candy
 
@@ -100,7 +99,7 @@ Agora vamos testar o acesso a LLM via Caddy de dentro do SQL Server.
 Abra o **Management Studio**, em uma janela de Query, cole e execute o comando abaixo:
 
 ```sql
-use Landry_Blogs
+use <seu banco de dados>
 go
 
 -- Habilitar preview features (necessário no SQL Server 2025)
