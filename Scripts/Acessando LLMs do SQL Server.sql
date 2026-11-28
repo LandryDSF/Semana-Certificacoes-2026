@@ -1,10 +1,8 @@
 /***************************************************************************
- Workshop SQL Server Expert 6ª edição
- Construa Soluções com IA no SQL Server 2025
+ Semana das Certificações Microsoft DP-300 e DP-800
+ Autor: Landry Duailibe
 
  Hands On: Consumindo LLM Local Ollama + Caddy
-
- Autor: Landry Duailibe
 ****************************************************************************/
 use master
 go

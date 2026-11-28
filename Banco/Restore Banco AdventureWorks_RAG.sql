@@ -2,7 +2,7 @@
  Semana das Certificações Microsoft DP-300 e DP-800
  Autor: Landry Duailibe
 
- Hands On: Banco AdventureWorks_RAG que será utilizado no Workshop
+ Hands On: Restore Banco AdventureWorks_RAG
 ****************************************************************************/
 use master
 go
