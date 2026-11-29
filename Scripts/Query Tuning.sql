@@ -4,7 +4,6 @@
  
  Hands On: Otimização de Consultas
 **********************************************************/
-
 use AdventureWorks_RAG
 go
 
