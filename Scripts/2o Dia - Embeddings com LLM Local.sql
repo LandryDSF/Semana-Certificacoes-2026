@@ -1,15 +1,9 @@
-/***************************************************************************
- Workshop SQL Server Expert 6ª edição
- Construa Soluções com IA no SQL Server 2025
-
- Hands On: Embeddings
-
- Objetivo:
- Demonstrar como gerar Embeddings no SQL Server utilizando Modelo Local
- e função AI_GENERATE_EMBEDDINGS().
-
+/*********************************************************
+ Semana das Certificações Microsoft DP-300 e DP-800
  Autor: Landry Duailibe
-****************************************************************************/
+ 
+ Hands On: Embeddings com LLM Local
+**********************************************************/
 use AdventureWorks_RAG
 go
 

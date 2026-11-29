@@ -1,16 +1,9 @@
-/***************************************************************************
- Workshop SQL Server Expert 6ª edição
- Construa Soluções com IA no SQL Server 2025
-
- Hands On: Tipo Vector no SQL Server
-
- Objetivo:
- Demonstrar, na prática, como representar informações utilizando vetores no
- SQL Server 2025, armazenando-os no tipo de dado VECTOR e utilizando funções
- nativas para consultar suas propriedades e medir a similaridade entre vetores.
-
+/*********************************************************
+ Semana das Certificações Microsoft DP-300 e DP-800
  Autor: Landry Duailibe
-****************************************************************************/
+ 
+ Hands On: Tipo Vector no SQL Server
+**********************************************************/
 use AdventureWorks_RAG
 go
 
