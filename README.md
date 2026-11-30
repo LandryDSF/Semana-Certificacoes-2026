@@ -10,7 +10,7 @@ Este repositório reúne os **scripts T-SQL, exemplos práticos e materiais de a
 🎓 **Professor:** Landry Duailibe
 💻 **Formato:** Online e gratuito
 
-### 🎯 Objetivo do evento
+## 🎯 Objetivo do evento
 
 Apresentar as certificações Microsoft **DP-300 e DP-800**, explicar como se preparar para os exames e demonstrar recursos técnicos cobrados nas provas.
 
@@ -56,6 +56,14 @@ O evento contempla desde conceitos fundamentais até recursos avançados de admi
 - Formatos das questões, agendamento e dicas para os exames.
 - Simulados e estratégias de preparação.
 - Como organizar uma rotina de estudos.
+
+---
+
+## Aulas Introdução do SQL Server
+
+Playlist no Canal SQL Server Expert no Youtube com aulas de introdução ao SQL Server.
+
+🔗 [Link](https://www.youtube.com/playlist?list=PLFJZoKXyt7iZItLuwqA9uUwIPhZlbC8-H)
 
 ---
 
