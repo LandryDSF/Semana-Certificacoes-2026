@@ -1,10 +1,10 @@
-/******************************************************
- LIVE #128 – Consumindo Modelos de IA no SQL Server com Microsoft Foundry | Foco na Certificação DP-800
+/*********************************************************
+ Semana das Certificações Microsoft DP-300 e DP-800
  Autor: Landry Duailibe
-
- Hands On: Habilitando e Consumindo IA no SQL Server
-********************************************************/
-use AULA
+ 
+ Hands On: Consumindo IA no SQL Server
+**********************************************************/
+use AdventureWorks_RAG
 go
 
 -- Habilitando o uso do recurso de endpoint externo no SQL Server

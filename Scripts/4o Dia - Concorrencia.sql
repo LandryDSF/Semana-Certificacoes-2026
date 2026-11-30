@@ -1,17 +1,10 @@
-/*******************************************
+/*********************************************************
+ Semana das Certificações Microsoft DP-300 e DP-800
  Autor: Landry Duailibe
-
- Hands On LIVE #080: Isolation Level
-********************************************/
-use master
-go
-
-CREATE DATABASE LiveDB
-go
-ALTER DATABASE LiveDB SET RECOVERY simple
-go
-
-use LiveDB
+ 
+ Hands On: Concorrência no SQL Server
+**********************************************************/
+use AdventureWorks_RAG
 go
 
 -- Cria Tabela para demonstração Snapshot Isolation Level
@@ -51,7 +44,7 @@ ROLLBACK
 /******************
  Conexão 2
 *******************/
-SELECT * FROM LiveDB.dbo.Funcionario -- with (nolock)
+SELECT * FROM AdventureWorks_RAG.dbo.Funcionario -- with (nolock)
 WHERE PK = 10 -- Salario = 3000.00
 
 
