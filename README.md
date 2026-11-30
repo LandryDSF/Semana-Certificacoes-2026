@@ -185,7 +185,7 @@ Formação em administração do SQL Server, performance, Azure SQL e preparaç�
 **Formação SQL IA Expert**  
 Formação em desenvolvimento SQL e Inteligência Artificial, alinhada à certificação DP-800.
 
-🌐 **Site oficial:** [SQL Server Expert]([https://sqlserver-expert.dev.br](https://sqlserver-expert.dev.br/?utm_campaign=root_guithub&sck=root_github))
+🌐 **Site oficial:** [SQL Server Expert]([https://sqlserver-expert.dev.br/?utm_campaign=root_guithub&sck=root_github])
 
 ---
 
