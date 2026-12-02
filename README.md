@@ -116,6 +116,10 @@ Questões e gabaritos podem conter erros ou informações desatualizadas. Sempre
 
 ## ☁️ Microsoft Azure — Links Úteis
 
+### Mais de 80 regiões espalhadas pelo globo
+
+🔗 [Infraestrutura Global do Azure](https://azure.microsoft.com/pt-br/explore/global-infrastructure)
+
 ### Criar uma conta gratuita no Azure
 
 Novos clientes elegíveis podem receber créditos promocionais para experimentar os serviços do Azure durante 30 dias, conforme as condições da oferta.
