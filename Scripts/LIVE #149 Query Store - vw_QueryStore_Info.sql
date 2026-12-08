@@ -3,7 +3,7 @@
              Semana das Certificações SQL Server DP-300 e DP-800
  Autor: Landry Duailibe
 
- Hands On: Query Store
+ Hands On: Query Store VIEW
 ********************************************************************/
 use DB_Tuning
 go
